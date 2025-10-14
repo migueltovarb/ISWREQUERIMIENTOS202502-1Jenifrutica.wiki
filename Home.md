@@ -1,1 +1,3 @@
-Welcome to the ISWREQUERIMIENTOS202502-1Jenifrutica wiki!
+Autor: Jenifer Daniela Urbano Córdoba
+Email: jenifer.urbano@campusucc.edu.co
+wanabana
