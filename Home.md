@@ -8,7 +8,7 @@ El proyecto tiene como propósito aplicar los principios, técnicas y herramient
 
 ## **🎀 Descripción general del proyecto**
 
-El sistema **TROLI** (Tool for Registering and Organizing Learning Information) busca optimizar los procesos de **gestión de estudiantes y notas** dentro de un entorno educativo.  
+El sistema **TROLI** ([Tool for Registering and Organizing Learning Information](https://jenifufa.pythonanywhere.com/login)) busca optimizar los procesos de **gestión de estudiantes y notas** dentro de un entorno educativo.  
 Su objetivo principal es proporcionar una herramienta digital que simplifique el registro de información, favorezca la transparencia en la evaluación y modernice la interacción entre docentes, estudiantes y administración.
 
 El sistema permitirá, en términos generales:
